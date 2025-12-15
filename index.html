@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KRISH_COVID_REPORT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>KRISH_COVID_REPORT</h2>
+
+  <div class="card">
+    <h1 for="stateInput">Enter State Name:</h1>
+    <input type="text" id="stateInput" >
+    <button id="btn">Get Data</button>
+    <p id="err" class="error"></p>
+  </div>
+
+  <div class="card result-card" id="resultCard">
+    <h3 id="stateName"></h3>
+    <p>Total Cases: <h1 id="cases"></h1></p>
+    <p>Total Deaths: <h1 id="deaths"></h1></p>
+    <p>Total Recovered: <h1 id="recovered"></h1></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
